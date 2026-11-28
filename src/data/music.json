@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-27T20:39:33+00:00",
+  "updated_at": "2026-11-28T16:53:15+00:00",
   "mirror": {
     "id": "3SxxXBevKOY9QiCKFTQPKV",
     "name": "Vikas's Liked songs",
     "url": "https://open.spotify.com/playlist/3SxxXBevKOY9QiCKFTQPKV",
     "cover": "https://mosaic.scdn.co/640/ab67616d00001e020d66934f5370419636c78f18ab67616d00001e023c29c8c7da00a34f0e94e271ab67616d00001e02c261fb67f16d5106f30393d6ab67616d00001e02dd7ea25884f7fbbe8ae59a4b",
-    "track_count": 2086,
+    "track_count": 2087,
     "public": true
   },
   "languages": [
@@ -14,7 +14,7 @@
       "name": "TELUGU-SONGS",
       "url": "https://open.spotify.com/playlist/2d9pU8mfv86o0QCIJfSvLw",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e02641e6b71cc65c24b09782359ab67616d00001e0284351604b643064b97982db5ab67616d00001e02964d6b6215ac9d2c6ecdf2d0ab67616d00001e02b9e6c59aee9d6380c2959a89",
-      "track_count": 1342,
+      "track_count": 1398,
       "public": true
     },
     {
@@ -22,7 +22,7 @@
       "name": "ENGLISH-SONGS",
       "url": "https://open.spotify.com/playlist/4P3T7DhRnQw7aWfQKzmzqu",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e0235acc5800d9c2a7423778dadab67616d00001e02405fdad252857e01dbced96aab67616d00001e0246de1a3575627a1745f2aa3eab67616d00001e02f83de96aab1cbfb0d103e80a",
-      "track_count": 804,
+      "track_count": 905,
       "public": true
     },
     {
@@ -30,7 +30,7 @@
       "name": "HINDI-SONGS",
       "url": "https://open.spotify.com/playlist/4cj9ITwaKF6lI6BuRIfEiU",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e02011b67fad3083f48679c108aab67616d00001e02677184da0a32379ad295588bab67616d00001e0289b4680d8f1f98700fa1d724ab67616d00001e02fcfd2ce1257f0615265cc08b",
-      "track_count": 471,
+      "track_count": 487,
       "public": true
     },
     {
@@ -38,7 +38,7 @@
       "name": "TAMIL-SONGS",
       "url": "https://open.spotify.com/playlist/1X21ugSPKFQf6DiqATg8mK",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e02cc92b33fd12084aed031efb2ab67616d00001e02e5662c0cd4c2dd1405b86806ab67616d00001e02e75a99df907b1d78e8364e3eab67616d00001e02eedda1fa5a18278ba61ff971",
-      "track_count": 204,
+      "track_count": 265,
       "public": true
     },
     {
@@ -46,7 +46,7 @@
       "name": "KANNADA-MALAYALAM-SONGS",
       "url": "https://open.spotify.com/playlist/7Ei1eHtDpyQ5rcyvpEoj9R",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e02031bc165cf2ec61731998f22ab67616d00001e020e12fd71f62b3715e1ac885dab67616d00001e02c5e1a934ca610a0bd6c1318eab67616d00001e02e174e4768d4b5b55edf25067",
-      "track_count": 42,
+      "track_count": 69,
       "public": true
     }
   ],
@@ -164,6 +164,14 @@
       "public": true
     },
     {
+      "id": "0mm4FPpDYXxs41rlOS93ve",
+      "name": "My Playlist #34",
+      "url": "https://open.spotify.com/playlist/0mm4FPpDYXxs41rlOS93ve",
+      "cover": "https://mosaic.scdn.co/640/ab67616d00001e023228ca221867c0cfb9d3bd0dab67616d00001e0234197a8c2398c78b3fd634aeab67616d00001e02e3dd6555d6157f0f4d3b2514ab67616d00001e02f42a20c7bcdb15edda8f48a3",
+      "track_count": 15,
+      "public": true
+    },
+    {
       "id": "4Q6MBi38oYYex6aIlokwQi",
       "name": "gOLDIES",
       "url": "https://open.spotify.com/playlist/4Q6MBi38oYYex6aIlokwQi",
@@ -233,14 +241,6 @@
       "url": "https://open.spotify.com/playlist/7s08v200x9MSgi6DYJ15vP",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e024fb9831e05240c77b001437aab67616d00001e02692a6dd5adeb24ec28d66613ab67616d00001e02c0e473d131ff89200716af35ab67616d00001e02e144c1288793dfabf56f4840",
       "track_count": 6,
-      "public": true
-    },
-    {
-      "id": "0mm4FPpDYXxs41rlOS93ve",
-      "name": "My Playlist #34",
-      "url": "https://open.spotify.com/playlist/0mm4FPpDYXxs41rlOS93ve",
-      "cover": "https://mosaic.scdn.co/640/ab67616d00001e023228ca221867c0cfb9d3bd0dab67616d00001e0234197a8c2398c78b3fd634aeab67616d00001e02e3dd6555d6157f0f4d3b2514ab67616d00001e02f42a20c7bcdb15edda8f48a3",
-      "track_count": 5,
       "public": true
     }
   ]
