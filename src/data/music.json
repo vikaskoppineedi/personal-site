@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T01:32:50+00:00",
+  "updated_at": "2026-12-12T01:30:34+00:00",
   "mirror": {
     "id": "3SxxXBevKOY9QiCKFTQPKV",
     "name": "Vikas's Liked songs",
     "url": "https://open.spotify.com/playlist/3SxxXBevKOY9QiCKFTQPKV",
     "cover": "https://mosaic.scdn.co/640/ab67616d00001e020d66934f5370419636c78f18ab67616d00001e023c29c8c7da00a34f0e94e271ab67616d00001e02c261fb67f16d5106f30393d6ab67616d00001e02dd7ea25884f7fbbe8ae59a4b",
-    "track_count": 2099,
+    "track_count": 2101,
     "public": true
   },
   "languages": [
@@ -13,8 +13,8 @@
       "id": "2d9pU8mfv86o0QCIJfSvLw",
       "name": "TELUGU-SONGS",
       "url": "https://open.spotify.com/playlist/2d9pU8mfv86o0QCIJfSvLw",
-      "cover": "https://mosaic.scdn.co/640/ab67616d00001e02641e6b71cc65c24b09782359ab67616d00001e0284351604b643064b97982db5ab67616d00001e02964d6b6215ac9d2c6ecdf2d0ab67616d00001e02b9e6c59aee9d6380c2959a89",
-      "track_count": 1400,
+      "cover": "https://mosaic.scdn.co/640/ab67616d00001e022cc07ba62b8b18f6bc6571ceab67616d00001e02737292ad7d87fb61fff8b2bfab67616d00001e02b7c8353a15b7c73ee6f78d7cab67616d00001e02bab2ea5ae2ba8103a99d1211",
+      "track_count": 1429,
       "public": true
     },
     {
@@ -30,7 +30,7 @@
       "name": "HINDI-SONGS",
       "url": "https://open.spotify.com/playlist/4cj9ITwaKF6lI6BuRIfEiU",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e02011b67fad3083f48679c108aab67616d00001e02677184da0a32379ad295588bab67616d00001e0289b4680d8f1f98700fa1d724ab67616d00001e02fcfd2ce1257f0615265cc08b",
-      "track_count": 493,
+      "track_count": 496,
       "public": true
     },
     {
@@ -45,8 +45,8 @@
       "id": "7Ei1eHtDpyQ5rcyvpEoj9R",
       "name": "KANNADA-MALAYALAM-SONGS",
       "url": "https://open.spotify.com/playlist/7Ei1eHtDpyQ5rcyvpEoj9R",
-      "cover": "https://mosaic.scdn.co/640/ab67616d00001e02031bc165cf2ec61731998f22ab67616d00001e020e12fd71f62b3715e1ac885dab67616d00001e02c5e1a934ca610a0bd6c1318eab67616d00001e02e174e4768d4b5b55edf25067",
-      "track_count": 69,
+      "cover": "https://mosaic.scdn.co/640/ab67616d00001e022218f3970ac9dd6a7ef85d37ab67616d00001e023286f8be17c005e5e7eb0543ab67616d00001e024fb9831e05240c77b001437aab67616d00001e02c3aebb91d0bb8a9c167019a4",
+      "track_count": 39,
       "public": true
     }
   ],
@@ -56,7 +56,7 @@
       "name": "Atmos DeMo",
       "url": "https://open.spotify.com/playlist/3LNnsBCaXU7nZZXhG3MUDQ",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e0236be44fa861e00e2bdbf496cab67616d00001e024154754bb99fe8dfc6704ddaab67616d00001e0264ba66f8a81c52364e55db50ab67616d00001e0271bc5909b3b4fbb672557daf",
-      "track_count": 224,
+      "track_count": 223,
       "public": true
     },
     {
@@ -72,7 +72,7 @@
       "name": "Night-time-melodies",
       "url": "https://open.spotify.com/playlist/2WRkvc8CGSOYO4sb8kWFXb",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e0204f42b23a1aee55310aa1217ab67616d00001e022ccb009430c03e99572b7483ab67616d00001e0242f63348d458d7fb99ba114fab67616d00001e0246a2e185980b082e503f4212",
-      "track_count": 128,
+      "track_count": 140,
       "public": true
     },
     {
