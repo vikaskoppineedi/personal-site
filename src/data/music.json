@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T01:30:34+00:00",
+  "updated_at": "2026-12-13T00:07:27+00:00",
   "mirror": {
     "id": "3SxxXBevKOY9QiCKFTQPKV",
     "name": "Vikas's Liked songs",
     "url": "https://open.spotify.com/playlist/3SxxXBevKOY9QiCKFTQPKV",
     "cover": "https://mosaic.scdn.co/640/ab67616d00001e020d66934f5370419636c78f18ab67616d00001e023c29c8c7da00a34f0e94e271ab67616d00001e02c261fb67f16d5106f30393d6ab67616d00001e02dd7ea25884f7fbbe8ae59a4b",
-    "track_count": 2101,
+    "track_count": 2102,
     "public": true
   },
   "languages": [
@@ -72,7 +72,7 @@
       "name": "Night-time-melodies",
       "url": "https://open.spotify.com/playlist/2WRkvc8CGSOYO4sb8kWFXb",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e0204f42b23a1aee55310aa1217ab67616d00001e022ccb009430c03e99572b7483ab67616d00001e0242f63348d458d7fb99ba114fab67616d00001e0246a2e185980b082e503f4212",
-      "track_count": 140,
+      "track_count": 168,
       "public": true
     },
     {
@@ -92,6 +92,14 @@
       "public": true
     },
     {
+      "id": "5rCvZpodMppLdGsZDBqcSq",
+      "name": "Party songs",
+      "url": "https://open.spotify.com/playlist/5rCvZpodMppLdGsZDBqcSq",
+      "cover": "https://mosaic.scdn.co/640/ab67616d00001e025375a4136d2044531b787ad8ab67616d00001e0260f2372d71d968641d3b3d03ab67616d00001e028cd26989f23d90fbe06d57b0ab67616d00001e02ca210c19fbfd1e1f28637677",
+      "track_count": 70,
+      "public": true
+    },
+    {
       "id": "5om9WB69HUeKmtV0DoyQA2",
       "name": "Afro house",
       "url": "https://open.spotify.com/playlist/5om9WB69HUeKmtV0DoyQA2",
@@ -105,14 +113,6 @@
       "url": "https://open.spotify.com/playlist/1w1eK5vGecAnuu3225o9op",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e026b0848410ff13596fbea8329ab67616d00001e0280ec3be377f0702fc7f7af91ab67616d00001e02b65ccf362b59a6672d22bb3dab67616d00001e02c1406f59658a6ca42b025a48",
       "track_count": 59,
-      "public": true
-    },
-    {
-      "id": "5rCvZpodMppLdGsZDBqcSq",
-      "name": "Party songs",
-      "url": "https://open.spotify.com/playlist/5rCvZpodMppLdGsZDBqcSq",
-      "cover": "https://mosaic.scdn.co/640/ab67616d00001e025375a4136d2044531b787ad8ab67616d00001e0260f2372d71d968641d3b3d03ab67616d00001e028cd26989f23d90fbe06d57b0ab67616d00001e02ca210c19fbfd1e1f28637677",
-      "track_count": 54,
       "public": true
     },
     {
@@ -144,7 +144,7 @@
       "name": "Top Played Last Year",
       "url": "https://open.spotify.com/playlist/1FSbBVxAY9Hk3h1LlMW2Hh",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e020576b161a9f480c92f2f4ad1ab67616d00001e02432d5203e60ae236cde678e4ab67616d00001e02ca210c19fbfd1e1f28637677ab67616d00001e02cbe25308c44d2ec219976b3b",
-      "track_count": 35,
+      "track_count": 34,
       "public": true
     },
     {
@@ -152,7 +152,7 @@
       "name": "Telugu mass dj",
       "url": "https://open.spotify.com/playlist/2PhwKtoAxtOu63D50xcyoZ",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e021b56cd6e2dc357a4fbee8bdaab67616d00001e02202f0714656c05b76c171614ab67616d00001e0225a1872b13fb6aa3599677daab67616d00001e024a254e1e2db5cf341bde4e61",
-      "track_count": 29,
+      "track_count": 30,
       "public": true
     },
     {
