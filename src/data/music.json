@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T15:00:41+00:00",
+  "updated_at": "2026-12-19T14:09:48+00:00",
   "mirror": {
     "id": "3SxxXBevKOY9QiCKFTQPKV",
     "name": "Vikas's Liked songs",
     "url": "https://open.spotify.com/playlist/3SxxXBevKOY9QiCKFTQPKV",
     "cover": "https://mosaic.scdn.co/640/ab67616d00001e02090ed69905e15652f531cd24ab67616d00001e020ac411e9eeb9fe1a3a00c6d6ab67616d00001e02588f9f6217fcfc0084e3ad5eab67616d00001e026abd5f24d9d4d579c322ce54",
-    "track_count": 2119,
+    "track_count": 2118,
     "public": true
   },
   "languages": [
@@ -14,7 +14,7 @@
       "name": "TELUGU-SONGS",
       "url": "https://open.spotify.com/playlist/2d9pU8mfv86o0QCIJfSvLw",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e022cc07ba62b8b18f6bc6571ceab67616d00001e02737292ad7d87fb61fff8b2bfab67616d00001e02b7c8353a15b7c73ee6f78d7cab67616d00001e02bab2ea5ae2ba8103a99d1211",
-      "track_count": 1429,
+      "track_count": 1433,
       "public": true
     },
     {
@@ -22,7 +22,7 @@
       "name": "ENGLISH-SONGS",
       "url": "https://open.spotify.com/playlist/4P3T7DhRnQw7aWfQKzmzqu",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e0235acc5800d9c2a7423778dadab67616d00001e02405fdad252857e01dbced96aab67616d00001e0246de1a3575627a1745f2aa3eab67616d00001e02f83de96aab1cbfb0d103e80a",
-      "track_count": 907,
+      "track_count": 906,
       "public": true
     },
     {
@@ -30,7 +30,7 @@
       "name": "HINDI-SONGS",
       "url": "https://open.spotify.com/playlist/4cj9ITwaKF6lI6BuRIfEiU",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e02011b67fad3083f48679c108aab67616d00001e02677184da0a32379ad295588bab67616d00001e0289b4680d8f1f98700fa1d724ab67616d00001e02fcfd2ce1257f0615265cc08b",
-      "track_count": 510,
+      "track_count": 502,
       "public": true
     },
     {
@@ -72,7 +72,7 @@
       "name": "Night-time-melodies",
       "url": "https://open.spotify.com/playlist/2WRkvc8CGSOYO4sb8kWFXb",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e0210bfea01969f6d56008a8d3eab67616d00001e022b00dea75bd86fe9bbf2aed1ab67616d00001e02a464c3e47d39b13acd5e3845ab67616d00001e02f19e10982da28f667a91ff5e",
-      "track_count": 183,
+      "track_count": 180,
       "public": true
     },
     {
@@ -172,14 +172,6 @@
       "public": true
     },
     {
-      "id": "1QK8QQR5Qy55eJI9bQTiFk",
-      "name": "FAV_DRUM&BASS",
-      "url": "https://open.spotify.com/playlist/1QK8QQR5Qy55eJI9bQTiFk",
-      "cover": "https://mosaic.scdn.co/640/ab67616d00001e02006ae5f75389c19955930f4bab67616d00001e0200f5b7510cbed3e510ac8d7bab67616d00001e029d8bb94c45b88a8b7abc5c7aab67616d00001e02c49f59a5fb56e49d55b36558",
-      "track_count": 15,
-      "public": true
-    },
-    {
       "id": "4Q6MBi38oYYex6aIlokwQi",
       "name": "gOLDIES",
       "url": "https://open.spotify.com/playlist/4Q6MBi38oYYex6aIlokwQi",
@@ -241,6 +233,14 @@
       "url": "https://open.spotify.com/playlist/7s08v200x9MSgi6DYJ15vP",
       "cover": "https://mosaic.scdn.co/640/ab67616d00001e024fb9831e05240c77b001437aab67616d00001e02692a6dd5adeb24ec28d66613ab67616d00001e02c0e473d131ff89200716af35ab67616d00001e02e144c1288793dfabf56f4840",
       "track_count": 6,
+      "public": true
+    },
+    {
+      "id": "1QK8QQR5Qy55eJI9bQTiFk",
+      "name": "FAV_DRUM&BASS",
+      "url": "https://open.spotify.com/playlist/1QK8QQR5Qy55eJI9bQTiFk",
+      "cover": "https://mosaic.scdn.co/640/ab67616d00001e02006ae5f75389c19955930f4bab67616d00001e0200f5b7510cbed3e510ac8d7bab67616d00001e029d8bb94c45b88a8b7abc5c7aab67616d00001e02c49f59a5fb56e49d55b36558",
+      "track_count": 5,
       "public": true
     }
   ]
